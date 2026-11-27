@@ -394,7 +394,7 @@ function App() {
           h("div", { className: "hero-copy" },
             h(Mark, null, "JUAN CARLOS ORTEGA · HUELVA"),
             h("h1", null, "Desarrollador", h("br"), h("span", { className: "title-accent" }, "Multiplataforma.")),
-            h("p", { className: "hero-intro" }, "Técnico Superior en DAM y estudiante de 3.º de Ingeniería Informática, con orientación a Ingeniería del Software. He participado en desarrollo y mantenimiento web durante mis prácticas en Regisof."),
+            h("p", { className: "hero-intro" }, "Técnico Superior en DAM, recientemente graduado. He participado en desarrollo y mantenimiento web durante mis prácticas en Regisof y quiero seguir creciendo en el sector tecnológico."),
             h("div", { className: "hero-actions" },
               h(Action, { className: "button-primary", onClick: () => jump("proyectos") }, "Explorar proyectos", h("span", { className: "arrow" }, "↘")),
               h("a", { className: "button button-quiet", href: profile.githubUrl, target: "_blank", rel: "noreferrer" }, "Mi GitHub ↗"),
@@ -437,7 +437,7 @@ function App() {
           ),
           h("div", { className: "skill-intro-grid" },
             h("div", { className: "skill-anchor" }, h("span", { className: "skill-number" }, "DAM"), h("div", null, h("h3", null, "Desarrollo multiplataforma"), h("p", { className: "muted" }, "Formación técnica para construir aplicaciones de principio a fin."))),
-            h("div", { className: "skill-anchor" }, h("span", { className: "skill-number" }, "SE"), h("div", null, h("h3", null, "Ingeniería del Software"), h("p", { className: "muted" }, "Formación universitaria actual con foco en diseño y evolución de software.")))
+            h("div", { className: "skill-anchor" }, h("span", { className: "skill-number" }, "SE"), h("div", null, h("h3", null, "Aprendizaje continuo"), h("p", { className: "muted" }, "Interés futuro en Ingeniería Informática y Ciberseguridad.")))
           ),
           h("div", { className: "skill-groups" }, visibleGroups.map(group => h("div", { className: "skill-group", key: group.id },
             h("div", { className: "skill-group-head" }, h("h3", null, group.title), h("p", { className: "muted small" }, group.description)),
@@ -450,7 +450,7 @@ function App() {
           h("div", { className: "section-heading" }, h("div", null, h(Mark, null, "03 / PERFIL PROFESIONAL"), h("h2", null, "Aprender haciendo", h("span", { className: "title-accent" }, ".")))),
           h("p", { className: "about-summary" }, about.professionalSummary),
           h("div", { className: "timeline" },
-            h("div", { className: "timeline-item" }, h("span", { className: "timeline-index mono" }, "01"), h("div", null, h(Mark, null, "AHORA"), h("h3", null, about.currentStudies), h("p", { className: "muted" }, about.focus + "."))),
+            h("div", { className: "timeline-item" }, h("span", { className: "timeline-index mono" }, "01"), h("div", null, h(Mark, null, "OBJETIVO"), h("h3", null, about.currentStudies), h("p", { className: "muted" }, about.focus + "."))),
             h("div", { className: "timeline-item" }, h("span", { className: "timeline-index mono" }, "02"), h("div", null, h(Mark, null, "TITULACIÓN"), h("h3", null, about.priorStudies), h("p", { className: "muted" }, "I.E.S. La Marisma · Huelva · 2024")))
           ),
           h("div", { className: "experience-card" },
