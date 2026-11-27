@@ -1,0 +1,36 @@
+// Proyectos locales. Completa problema, solución, tecnologías y repositorio
+// cuando quieras; el botón «Añadir proyecto» genera objetos con esta estructura.
+export const projects = [
+  {
+    id: "gota",
+    title: "Gota",
+    category: "Web",
+    summary: "Proyecto web real, incorporado al portafolio. El objetivo, las tecnologías y el enlace de demo están pendientes de completar.",
+    problem: "",
+    solution: "",
+    architecture: "",
+    challenges: "",
+    technologies: [],
+    github: "",
+    demo: "",
+    featured: true,
+    source: "local",
+    needsDetails: true,
+  },
+  {
+    id: "pulso",
+    title: "Pulso",
+    category: "Aplicación web",
+    summary: "Proyecto web con demo pública. Explora Pulso directamente y consulta esta ficha para ampliar su enfoque y tecnologías.",
+    problem: "",
+    solution: "",
+    architecture: "",
+    challenges: "",
+    technologies: [],
+    github: "",
+    demo: "https://pulso-c6xq.onrender.com/",
+    featured: true,
+    source: "local",
+    needsDetails: true,
+  },
+];
