@@ -9,11 +9,11 @@ export const profile = {
 };
 
 export const about = {
-  currentStudies: "Ingeniería Informática · 3.º curso",
-  focus: "Orientación a Ingeniería del Software",
+  currentStudies: "Ingeniería Informática y Ciberseguridad",
+  focus: "Me gustaría estudiar estas áreas para ampliar mis competencias",
   priorStudies: "Técnico especializado en Desarrollo de Aplicaciones Multiplataforma (DAM)",
   professionalSummary:
-    "Soy desarrollador de aplicaciones multiplataforma y estudiante de Ingeniería Informática, con orientación a Ingeniería del Software. En mis prácticas en Regisof participé en el desarrollo y mantenimiento de aplicaciones web, colaborando con el equipo y resolviendo problemas. Me definen la iniciativa, la responsabilidad y las ganas de seguir aprendiendo.",
+    "Soy desarrollador de aplicaciones multiplataforma, recientemente graduado. En mis prácticas en Regisof participé en el desarrollo y mantenimiento de aplicaciones web, colaborando con el equipo y resolviendo problemas. Me definen la iniciativa, la responsabilidad y las ganas de seguir aprendiendo. A futuro, me gustaría estudiar Ingeniería Informática y Ciberseguridad.",
   personal:
     "La tecnología me mueve, pero no ocupa todo: también me gusta la música, entrenar, viajar y montar buenos planes con colegas. Tocar y componer me da otra forma de crear; aprender idiomas y programar mantienen viva mi curiosidad.",
   experience: {
@@ -27,7 +27,6 @@ export const about = {
     ],
   },
   education: [
-    { title: "Ingeniería Informática", institution: "3.º curso · en curso", date: "Actualidad", highlight: true },
     { title: "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)", institution: "I.E.S. La Marisma · Huelva", date: "2024", highlight: true },
     { title: "Bachillerato en Humanidades y Ciencias Sociales", institution: "I.E.S. Pablo Neruda · Huelva", date: "2022" },
     { title: "Educación Secundaria Obligatoria", institution: "I.E.S. Estuaria · Huelva", date: "2020" },
